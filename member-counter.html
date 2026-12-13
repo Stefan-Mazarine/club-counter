@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Respect to Stormtroopers – Members</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: transparent;
+    font-family: Georgia, "Times New Roman", serif;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e6e6e6;
+  }
+  .box { text-align: center; padding: 8px; }
+  .count { font-size: 2.6rem; font-weight: bold; color: #ffd24a; line-height: 1.1; }
+  .label { font-size: 0.95rem; color: #bbb; margin-top: 2px; }
+  .error { font-size: 0.85rem; color: #e57373; }
+</style>
+</head>
+<body>
+  <div class="box">
+    <div class="count" id="count">…</div>
+    <div class="label" id="label">members</div>
+  </div>
+
+<script>
+  var CLUB_ID = "respect-to-stormtroopers";
+  var API_URL = "https://api.chess.com/pub/club/" + CLUB_ID;
+  var REFRESH_MS = 5 * 60 * 1000; // refresh every 5 minutes
+
+  function update() {
+    fetch(API_URL)
+      .then(function (r) {
+        if (!r.ok) throw new Error("HTTP " + r.status);
+        return r.json();
+      })
+      .then(function (data) {
+        document.getElementById("count").textContent =
+          Number(data.members_count).toLocaleString("en-US");
+        document.getElementById("label").textContent = "members";
+      })
+      .catch(function () {
+        document.getElementById("label").className = "error";
+        document.getElementById("label").textContent = "Couldn't load the count";
+      });
+  }
+
+  update();
+  setInterval(update, REFRESH_MS);
+</script>
+</body>
+</html>
