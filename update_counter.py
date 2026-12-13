@@ -1,4 +1,4 @@
-import json, sys, datetime, urllib.request
+import json, sys, datetime, urllib.request 
 
 CLUB = "respect-to-stormtroopers"
 GOALS = [5, 10, 15, 20, 30, 40, 50, 75, 100, 125, 150, 175, 200]
