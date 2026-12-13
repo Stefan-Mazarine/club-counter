@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="110" viewBox="0 0 280 110">
+  <rect x="0.5" y="0.5" width="279" height="109" rx="10" fill="#000" stroke="#222"/>
+  <text x="140" y="24" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"
+        font-size="10" letter-spacing="2" fill="#666" font-weight="700">MEMBERS</text>
+  <text x="140" y="62" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"
+        font-size="38" font-weight="800" fill="#fff">123</text>
+  <rect x="20" y="72" width="240" height="6" rx="3" fill="#1a1a1a"/>
+  <rect x="20" y="72" width="221" height="6" rx="3" fill="#2ecc71"/>
+  <text x="140" y="94" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"
+        font-size="10" letter-spacing="1" fill="#3498db" font-weight="600">NEXT GOAL: 125  (2 to go)</text>
+  <text x="140" y="105" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif"
+        font-size="7" fill="#444">updated 2026-12-13 UTC</text>
+</svg>
