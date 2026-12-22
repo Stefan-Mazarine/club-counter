@@ -14,8 +14,13 @@ CLUBS = [
         "goals": [5, 10, 15, 20, 30, 40, 50, 75, 100, 125, 150, 175, 200],
     },
     {
-        "club": "respect-to-stormtroopers-star-destroyer",
-        "file": "star-destroyer.png",
+        "club": "star-wars-meme-club",
+        "file": "star-wars-meme-club.png",
+        "goals": [5, 10, 15, 20, 25, 30, 40, 50, 75, 100],
+    },
+    {
+        "club": "the-endgame-guild",
+        "file": "endgame-guild.png",
         "goals": [5, 10, 15, 20, 30, 40, 50, 75, 100],
     },
 ]
