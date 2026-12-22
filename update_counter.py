@@ -10,18 +10,18 @@ from PIL import Image, ImageDraw, ImageFont
 CLUBS = [
     {
         "club": "respect-to-stormtroopers",
-        "file": "counter.png",  # keep whatever name your sidebar uses now
+        "file": "counter.png",
         "goals": [5, 10, 15, 20, 30, 40, 50, 75, 100, 125, 150, 175, 200],
     },
     {
         "club": "star-wars-meme-club",
         "file": "star-wars-meme-club.png",
-        "goals": [5, 10, 15, 20, 25, 30, 40, 50, 75, 100],
+        "goals": [5, 10, 15, 20, 30, 40, 50, 75, 100, 125, 150, 175, 200],
     },
     {
         "club": "the-endgame-guild",
         "file": "endgame-guild.png",
-        "goals": [5, 10, 15, 20, 30, 40, 50, 75, 100],
+        "goals": [5, 10, 15, 20, 30, 40, 50, 75, 100, 125, 150, 175, 200],
     },
 ]
 # =============================================================
