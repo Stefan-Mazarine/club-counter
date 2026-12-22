@@ -123,6 +123,6 @@ d.text((W / 2, (fy0 + fy1) / 2), f"{FINAL_GOAL}!", font=font(FB, 14 * S), fill=G
 # --- footer ---
 d.text((W / 2, 340 * S), f"updated {today} UTC", font=font(FR, 7 * S), fill=DIM, anchor="mm")
 
-out = os.environ.get("OUT", "counter.png")
+out = os.environ.get("OUT", "members.png")
 img.save(out)
 print("Members:", count, "->", out)
